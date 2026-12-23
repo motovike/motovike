@@ -6,12 +6,6 @@
         "repo": "nextlevelbuilder/ui-ux-pro-max-skill"
       }
     },
-    "ponytail": {
-      "source": {
-        "source": "github",
-        "repo": "DietrichGebert/ponytail"
-      }
-    },
     "marketingskills": {
       "source": {
         "source": "github",
@@ -21,7 +15,6 @@
   },
   "enabledPlugins": {
     "ui-ux-pro-max@ui-ux-pro-max-skill": true,
-    "ponytail@ponytail": true,
     "marketing-skills@marketingskills": true
   }
 }
