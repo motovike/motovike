@@ -11,10 +11,17 @@
         "source": "github",
         "repo": "DietrichGebert/ponytail"
       }
+    },
+    "marketingskills": {
+      "source": {
+        "source": "github",
+        "repo": "coreyhaines31/marketingskills"
+      }
     }
   },
   "enabledPlugins": {
     "ui-ux-pro-max@ui-ux-pro-max-skill": true,
-    "ponytail@ponytail": true
+    "ponytail@ponytail": true,
+    "marketing-skills@marketingskills": true
   }
 }
