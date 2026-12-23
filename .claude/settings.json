@@ -11,10 +11,17 @@
         "source": "github",
         "repo": "coreyhaines31/marketingskills"
       }
+    },
+    "humanizer": {
+      "source": {
+        "source": "github",
+        "repo": "blader/humanizer"
+      }
     }
   },
   "enabledPlugins": {
     "ui-ux-pro-max@ui-ux-pro-max-skill": true,
-    "marketing-skills@marketingskills": true
+    "marketing-skills@marketingskills": true,
+    "humanizer@humanizer": true
   }
 }
